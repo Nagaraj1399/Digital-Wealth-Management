@@ -1,0 +1,6 @@
+{
+  "name": "Agentic AI Wealth Advisor",
+  "description": "An Agentic, Mobile-Edge & Core-Decoupled financial wealth advisory and smart banking companion featuring an interactive animated avatar, predictive billing, Flink real-time transactions stream simulation, and secure execution guardrails.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
